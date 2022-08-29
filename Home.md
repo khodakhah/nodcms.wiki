@@ -1,4 +1,6 @@
-[NodCMS](http://nodcms.com) is a <strong>free</strong>, Multilingual, simple and powerful CMS based on [CodeIgniter4]((https://codeigniter.com/)).
+There is some documentation about NodCMS.
+
+NodCMS is a <strong>free</strong>, Multilingual, simple and powerful CMS based on [CodeIgniter4]((https://codeigniter.com/)).
 
 More information can be found at [nodcms.com](http://nodcms.com/).
 
