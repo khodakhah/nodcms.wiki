@@ -1,4 +1,3 @@
-# Sending a Pull Request
 This document is about guides and rules to [create a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) on NodCMS.
 
 The [Open Source Guide](https://opensource.guide) is a good first read for those new to contributing to open source!
