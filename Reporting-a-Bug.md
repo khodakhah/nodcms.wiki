@@ -1,4 +1,3 @@
-# Reporting a Bug
 ## Issues
 Issues are a quick way to point out a bug. If you find a bug or documentation error in NodCMS then please make sure that:
 
