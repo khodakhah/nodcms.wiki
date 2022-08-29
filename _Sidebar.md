@@ -1,5 +1,9 @@
-Official Website:
-[nodcms.com](https://nodcms.com)
+# WIKI
+[NodCMS](https://github.com/khodakhah/nodcms/wiki/NodCMS)
 
-User-Guide:
-[nodcms.com/user-guide](https://nodcms.com/user-guide/)
+[Contribute to NodCMS](https://github.com/khodakhah/nodcms/wiki/Contributing-to-NodCMS)
+
+# Other Links
+[Website](https://nodcms.com)
+
+[User-Guide](https://nodcms.com/user-guide/)
