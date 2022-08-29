@@ -1,5 +1,5 @@
 # WIKI
-[NodCMS](https://github.com/khodakhah/nodcms/wiki/NodCMS)
+[Home](https://github.com/khodakhah/nodcms/wiki/Home)
 
 [Contribute to NodCMS](https://github.com/khodakhah/nodcms/wiki/Contributing-to-NodCMS)
 
